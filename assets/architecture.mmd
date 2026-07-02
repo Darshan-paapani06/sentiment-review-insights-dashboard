@@ -1,0 +1,18 @@
+flowchart LR
+    A[Review / Tweet Dataset] --> B[Data Normalization]
+    B --> C[Text Cleaning]
+    C --> D[TF-IDF Vectorization]
+    D --> E[Model Training]
+    E --> F[Sentiment Classifier]
+    F --> G[Batch Predictions]
+    F --> H[Live Text Prediction]
+    G --> I[Streamlit Insights Dashboard]
+    H --> I
+    I --> J[Sentiment Trends]
+    I --> K[Keyword Signals]
+    I --> L[Business Recommendations]
+
+    subgraph Optional Advanced Track
+        M[BERT / DistilBERT Fine-tuning]
+        M --> F
+    end

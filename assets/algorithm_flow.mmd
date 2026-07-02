@@ -1,0 +1,7 @@
+flowchart TD
+    A[Raw review text] --> B[Clean HTML, URLs, mentions, noise]
+    B --> C[Tokenize words and n-grams]
+    C --> D[Compute TF-IDF weight]
+    D --> E[Train sentiment classifier]
+    E --> F[Predict positive / negative]
+    F --> G[Return confidence and insight category]

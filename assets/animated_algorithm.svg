@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="460" viewBox="0 0 1200 460">
+  <defs>
+    <style>
+      .title{font:700 30px Arial;fill:#0f172a}.step{font:700 16px Arial;fill:#0f172a}.desc{font:400 13px Arial;fill:#475569}
+      .card{fill:#fff;stroke:#cbd5e1;stroke-width:2;rx:16}.active{fill:#ecfeff;stroke:#0891b2;stroke-width:3;rx:16}
+      .arrow{stroke:#334155;stroke-width:3;marker-end:url(#a)}
+      .pulse{fill:#14b8a6;opacity:.85}
+    </style>
+    <marker id="a" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto" markerUnits="strokeWidth"><path d="M0,0 L0,6 L9,3 z" fill="#334155"/></marker>
+  </defs>
+  <rect width="1200" height="460" fill="#f8fafc"/>
+  <text class="title" x="48" y="55">Animated Algorithm: TF-IDF Sentiment Classification</text>
+  <text class="desc" x="48" y="82">Open this SVG in a browser or GitHub README to see the moving highlight that explains the pipeline sequence.</text>
+
+  <circle class="pulse" cx="105" cy="250" r="8">
+    <animate attributeName="cx" values="105;295;485;675;865;1055" dur="7.5s" repeatCount="indefinite"/>
+    <animate attributeName="r" values="8;15;8" dur="1.25s" repeatCount="indefinite"/>
+  </circle>
+
+  <rect class="active" x="45" y="150" width="130" height="140"/>
+  <text class="step" x="73" y="190">1. Review</text>
+  <text class="desc" x="65" y="220">Raw customer</text><text class="desc" x="65" y="240">feedback text</text>
+
+  <line class="arrow" x1="175" y1="220" x2="235" y2="220"/>
+  <rect class="card" x="235" y="150" width="130" height="140"/>
+  <text class="step" x="260" y="190">2. Clean</text>
+  <text class="desc" x="254" y="220">Remove URLs,</text><text class="desc" x="254" y="240">HTML, noise</text>
+
+  <line class="arrow" x1="365" y1="220" x2="425" y2="220"/>
+  <rect class="card" x="425" y="150" width="130" height="140"/>
+  <text class="step" x="448" y="190">3. TF-IDF</text>
+  <text class="desc" x="443" y="220">Convert words</text><text class="desc" x="443" y="240">to features</text>
+
+  <line class="arrow" x1="555" y1="220" x2="615" y2="220"/>
+  <rect class="card" x="615" y="150" width="130" height="140"/>
+  <text class="step" x="636" y="190">4. Model</text>
+  <text class="desc" x="637" y="220">Learn class</text><text class="desc" x="637" y="240">boundaries</text>
+
+  <line class="arrow" x1="745" y1="220" x2="805" y2="220"/>
+  <rect class="card" x="805" y="150" width="130" height="140"/>
+  <text class="step" x="824" y="190">5. Predict</text>
+  <text class="desc" x="829" y="220">Positive or</text><text class="desc" x="829" y="240">negative</text>
+
+  <line class="arrow" x1="935" y1="220" x2="995" y2="220"/>
+  <rect class="card" x="995" y="150" width="130" height="140"/>
+  <text class="step" x="1014" y="190">6. Insight</text>
+  <text class="desc" x="1018" y="220">Trends and</text><text class="desc" x="1018" y="240">actions</text>
+
+  <rect x="45" y="340" width="1080" height="62" rx="14" fill="#eef2ff" stroke="#c7d2fe"/>
+  <text x="70" y="377" font-family="Arial" font-size="16" fill="#312e81">Formula intuition: TF-IDF gives higher weight to words that are important inside one review but not too common across all reviews.</text>
+</svg>

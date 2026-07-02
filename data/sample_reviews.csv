@@ -1,0 +1,21 @@
+review,sentiment,rating,product,date
+The headphones are excellent. Battery lasts all day and the sound is clean.,positive,5,Headphones,2024-01-04
+Terrible delivery experience. The package arrived broken and support ignored me.,negative,1,Headphones,2024-01-05
+The laptop is fast lightweight and perfect for college assignments.,positive,5,Laptop,2024-01-08
+The charger stopped working in two days. Very disappointing quality.,negative,1,Charger,2024-01-10
+Camera quality is better than expected and low light photos look good.,positive,4,Smartphone,2024-01-13
+App keeps crashing after the latest update. I cannot complete checkout.,negative,2,Mobile App,2024-01-14
+The shoes fit well and feel comfortable for long walks.,positive,4,Shoes,2024-02-01
+The size chart is wrong and the return process is slow.,negative,2,Shoes,2024-02-04
+Customer support solved my issue within minutes. Really happy with the service.,positive,5,Service,2024-02-08
+Refund is still pending after three weeks. This is frustrating.,negative,1,Service,2024-02-11
+The smartwatch UI is smooth and health tracking looks accurate.,positive,4,Smartwatch,2024-03-02
+Notifications are delayed and the strap caused skin irritation.,negative,2,Smartwatch,2024-03-05
+Great value for money. I would recommend this to friends.,positive,5,Speaker,2024-03-09
+Sound is noisy at high volume and bluetooth disconnects often.,negative,2,Speaker,2024-03-12
+The course content is clear practical and beginner friendly.,positive,5,Course,2024-04-01
+Videos are outdated and the exercises do not match the lectures.,negative,2,Course,2024-04-05
+Clean packaging quick setup and reliable daily performance.,positive,4,Router,2024-04-08
+Internet drops every night and the device becomes very hot.,negative,1,Router,2024-04-10
+The new feature is useful and saves a lot of time.,positive,4,SaaS Tool,2024-05-01
+Pricing changed without proper notice. I am cancelling my plan.,negative,1,SaaS Tool,2024-05-03
