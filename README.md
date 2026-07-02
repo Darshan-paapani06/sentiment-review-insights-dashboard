@@ -15,6 +15,9 @@ The project is intentionally built in two layers:
 2. **Advanced learning layer** with an optional BERT/DistilBERT path for transformer-based sentiment modeling.
 
 ---
+<img width="1365" height="639" alt="Screenshot 2026-07-02 233435" src="https://github.com/user-attachments/assets/096998a3-1299-4663-91b9-4e17ebf0082b" />
+<img width="1362" height="628" alt="Screenshot 2026-07-02 233407" src="https://github.com/user-attachments/assets/f338db3d-3fe9-429e-8a8e-d41bcf6510ad" />
+<img width="1358" height="632" alt="Screenshot 2026-07-02 233423" src="https://github.com/user-attachments/assets/60851293-01a7-4a2d-81fd-278bef709706" />
 
 ## Executive Summary
 
